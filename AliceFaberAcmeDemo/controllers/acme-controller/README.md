@@ -1,5 +1,5 @@
 # Acme Controller
-Web controller for a Hyperledger Aries Acme CloudAgent
+Web controller for an ACA-Py Acme agent
 
 ## Table of Contents
 

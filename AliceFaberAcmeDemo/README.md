@@ -1,12 +1,12 @@
-# Aries Cloud Agent - Python (ACA-py) Demo Controllers
+# ACA-Py Demo Controllers
 
-Web controllers for the [Aries Cloud Agent - Python (ACA-Py)](https://github.com/hyperledger/aries-cloudagent-python) Faber/Alice agent [demo](https://github.com/hyperledger/aries-cloudagent-python/tree/master/demo#the-alicefaber-python-demo) aimed primarily at business or first-time Aries developers. The controllers are designed to provide an easy-to-use interface to showcase agent-to-agent interactions.
+Web controllers for the [ACA-Py](https://github.com/digital-credential-frameworks/acapy) Faber/Alice agent [demo](https://github.com/digital-credential-frameworks/acapy/tree/main/docs/demo#the-alicefaber-python-demo) aimed primarily at business or first-time ACA-Py developers. The controllers are designed to provide an easy-to-use interface to showcase agent-to-agent interactions.
 
 _See [Note to Developers](#note-to-developers) if you are a developer looking for specific information about the demo controller codebases._
 
 ## Table of Contents
 
-- [Aries Cloud Agent - Python (ACA-py) Demo Controllers](#aries-cloud-agent---python-aca-py-demo-controllers)
+- [ACA-Py Demo Controllers](#aca-py-demo-controllers)
   - [Table of Contents](#table-of-contents)
     - [Running in a Browser](#running-in-a-browser)
     - [Running With Docker](#running-with-docker)
@@ -37,8 +37,8 @@ In your browser, go to a docker playground service [Play with Docker](https://la
 On the [Play with Docker](https://labs.play-with-docker.com/) title screen, click "Start". On the next screen, click (in the left menu) "+Add a new instance". That will start up a terminal in your browser. Run the following commands to start the Web Demo:
 
 ```
-git clone https://github.com/hyperledger/aries-acapy-controllers.git
-cd aries-acapy-controllers/AliceFaberAcmeDemo
+git clone https://github.com/digital-credential-frameworks/acapy-controllers.git
+cd acapy-controllers/AliceFaberAcmeDemo
 LEDGER_URL=http://test.bcovrin.vonx.io ./run_demo webstart
 
 ```
@@ -83,7 +83,7 @@ The demos require a Hyperledger Indy Node network. Is is recommended to use the 
 
 ##### ACA-Py Agents
 
-Controllers are dependent on their respective cloud agents. Please follow instructions for [running agents locally](https://github.com/hyperledger/aries-cloudagent-python/tree/master/demo#running-locally) or [running agents in docker](https://github.com/hyperledger/aries-cloudagent-python/tree/master/demo#running-in-docker) as controllers wont do anything if agents are not running.
+Controllers are dependent on their respective cloud agents. Please follow instructions for [running agents locally](https://github.com/digital-credential-frameworks/acapy/tree/main/docs/demo#running-locally) or [running agents in docker](https://github.com/digital-credential-frameworks/acapy/tree/main/docs/demo#running-in-docker) as controllers wont do anything if agents are not running.
 
 **Note: the controllers will not do anything without running their agents.**
 
@@ -93,7 +93,7 @@ Please see the [Controller](./controllers/README.md) documentation for instructi
 
 ### Demo Walkthrough
 
-If you have made it this far, congratulations! 🎉 You are well on your way to becoming an Aries expert 💪.
+If you have made it this far, congratulations! 🎉 You are well on your way to becoming an ACA-Py expert 💪.
 
 You should have the controllers open in three different tabs of your browser:
 - Faber at http://localhost:9021 (running with docker) or http://localhost:5001 (running locally)

@@ -1,6 +1,6 @@
 # Faber Controller
 
-Web controller for a Hyperledger Aries Faber CloudAgent demo
+Web controller for an ACA-Py Faber agent demo
 
 ## Table of Contents
 

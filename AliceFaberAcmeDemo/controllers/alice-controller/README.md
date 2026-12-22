@@ -1,6 +1,6 @@
 # Alice Controller
 
-Web controller for a Hyperledger Aries Alice CloudAgent (aca-py)
+Web controller for an ACA-Py Alice agent
 
 ## Table of Contents
 
